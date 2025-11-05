@@ -1,0 +1,16 @@
+﻿# Ignore sensitive files and folders
+.env
+certs/*_key.pem
+certs/ca_key.pem
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+*.log
+transcripts/
+receipts/
+tests/evidence/
+.venv/
+venv/
+.idea/
+.vscode/
